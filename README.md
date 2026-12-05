@@ -1,8 +1,5 @@
-# React-project-2
-React-project-2
-
+Demo Home Furniture and Decor Store
  Project overview :
-
 This is an online shop for home and everyday items. It is built with React and TypeScript. The homepage shows products saved in the project. The Products page loads products from DummyJSON.
 
  How the app starts:
